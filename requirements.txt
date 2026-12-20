@@ -1,0 +1,5 @@
+# Read-aloud (朗读) + speech recognition (语音输入) dependencies
+edge-tts>=7.0
+vosk>=0.3.45
+av>=12
+numpy>=1.24
